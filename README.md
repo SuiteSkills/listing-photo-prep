@@ -111,3 +111,5 @@ Provided as-is, with no warranty. The tool only reads your original photos and w
 ## License
 
 MIT. Free to use, change and share. See [LICENSE](LICENSE).
+
+Also available on [Gumroad](https://suiteskills.gumroad.com/l/listing-photo-prep).
